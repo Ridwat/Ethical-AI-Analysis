@@ -1,6 +1,6 @@
-# Adetola Odulaja
+# Adetola Ridwat Odulaja
 
-### Business Analyst | Workflow Analysis & Automation
+### AI Solutions & Business Transformation Professional
 
 **Simplification · Automation · Data Integrity**  
 Ottawa, Canada
@@ -29,7 +29,7 @@ My professional practice centres on:
 - **Automation:** identify repeatable steps and define the rules, controls, and human review a solution needs.
 - **Stakeholder communication:** explain decisions, findings, and tradeoffs in language people can act on.
 
-The school projects below demonstrate the technical foundation supporting this work. Each project identifies its own implemented scope and evidence.
+The projects below combine a working independent AI application with academic technical foundations. Each project identifies its implemented scope and evidence. Each project identifies its own implemented scope and evidence.
 
 ## What I bring
 
@@ -44,7 +44,17 @@ The school projects below demonstrate the technical foundation supporting this w
 
 My broader professional toolkit includes Python, SQL, Excel, Power BI, Tableau, and CRM analysis. Individual project pages identify the tools actually used in that work.
 
-## Projects in development
+## AI solutions & automation portfolio
+
+### StyleARA AI — Working prototype
+
+**Status: Functional local prototype · Independent AI application**
+
+An AI-powered styling assistant that generates structured outfit recommendations based on occasion, personal style, budget, and outfit preference. Users can request separate model and flat-lay images on demand to manage API usage.
+
+**Focus:** AI product development · Business requirements · API integration · Cost-aware design · User testing
+
+[Explore StyleARA AI →](https://github.com/Ridwat/styleara-ai)
 
 ### RequestFlow AI
 
@@ -56,15 +66,17 @@ An AI-enabled request-intake and workflow assistant being designed around busine
 
 This project will join the completed showcase when its implementation, demo, and validation are available.
 
-### AI Stylist
+### Clinical EMR workflow automation — Planned
 
-**Status: Planned · Independent AI application**
+**Status: Concept / future portfolio project**
 
-An AI styling assistant concept for helping users explore outfit ideas and styling recommendations.
+Explore workflow efficiency in clinical documentation and information management using synthetic patient data, with attention to privacy, auditability, and human review. No clinical system or integration has been implemented.
 
-**Intended focus:** User needs · Recommendation workflows · Personalization · AI output evaluation
+### Job application workflow automation — Planned
 
-The detailed scope, implementation, and validation will be documented as the project develops.
+**Status: Concept / future portfolio project**
+
+Explore job matching, application tracking, and follow-up workflows, with user review before any external action. No automation has been implemented.
 
 ---
 
@@ -177,7 +189,7 @@ These repositories preserve the learning journey. Their documentation identifies
 
 ## How to read this portfolio
 
-These are academic projects and learning prototypes. Results identified as “saved” or “recorded” were checked against existing notebook outputs; they were not independently rerun during the portfolio documentation review. A configured CI workflow is not proof of a passing run, and deployment exercises are not presented as live services.
+This portfolio includes a working independent AI application, academic projects, and learning prototypes. Results identified as “saved” or “recorded” were checked against existing notebook outputs; they were not independently rerun during the portfolio documentation review. A configured CI workflow is not proof of a passing run, and deployment exercises are not presented as live services.
 
 Each project explains its question, method or available materials, evidence, limitations, and next improvements. Business relevance describes transferable skills rather than claiming commercial impact.
 
