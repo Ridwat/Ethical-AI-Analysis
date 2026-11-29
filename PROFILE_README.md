@@ -12,7 +12,7 @@ My focus is **turning business problems into practical, testable technology solu
 | Project | Status | What it demonstrates |
 | --- | --- | --- |
 | **StyleARA AI — Personal Styling Assistant** | **Local prototype · Private source** | Next.js, TypeScript, OpenAI API, outfit recommendations, budget filtering, and on-demand image generation |
-| **RequestFlow AI — Request Management** | **Prototype under validation · Private source** | Streamlit, AI-assisted routing, SQLite tracking, and SMTP notification code; reviewer-save flow needs correction |
+| **RequestFlow AI — Request Management** | **First MVP built · Sprint 1 delivered · Private source** | Streamlit, AI-assisted routing, SQLite tracking, and SMTP notification code; reviewer-save flow needs correction |
 | **Clinical EMR Workflow Automation** | **Planned** | Healthcare workflow analysis, synthetic-data prototypes, privacy, audit trails, and clinician review |
 | **Job Application Workflow Automation** | **Planned** | Job matching, application tracking, follow-up workflows, and user-controlled actions |
 
