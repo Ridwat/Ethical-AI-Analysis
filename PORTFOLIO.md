@@ -56,9 +56,9 @@ An AI styling assistant with occasion, style, budget, and outfit preferences; st
 
 Source is currently private. Live API behaviour and deployment were not verified in this review; estimated prices are not retailer listings.
 
-### RequestFlow AI — Prototype under validation
+### RequestFlow AI — First MVP / Sprint 1
 
-**Status: Local prototype · Reviewer workflow requires correction · Private source**
+**Status: First MVP built · Sprint 1 delivered · Validation ongoing · Private source**
 
 A Streamlit application with OpenAI-assisted request classification, rule-based fallback, SQLite request tracking, and SMTP notification code. The source includes a reviewer dashboard and history records.
 
