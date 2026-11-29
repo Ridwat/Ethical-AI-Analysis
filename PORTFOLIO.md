@@ -1,4 +1,4 @@
-# Adetola Ridwat Odulaja
+# Adetola Odulaja
 
 ### AI Solutions & Business Transformation Professional
 
@@ -13,9 +13,9 @@ I am a CBAP-certified Business Analyst and Salesforce Certified Business Analyst
 
 My Data Analytics & Artificial Intelligence diploma from Willis College, Ottawa, strengthens this practice with hands-on academic work in Python, data preparation, machine learning, model evaluation, and responsible AI. I combine this technical foundation with operational analysis and stakeholder collaboration to connect a business problem to a practical, testable solution.
 
-**CBAP** · **Salesforce Certified Business Analyst** · **Data Analytics & AI diploma graduate**
+**CBAP** · **Salesforce Certified Business Analyst** · **Salesforce Agentforce Specialist** · **Data Analytics & AI diploma graduate**
 
-[About me](#professional-summary) · [Workflow focus](#business-analysis--workflow-focus) · [Featured projects](#featured-work) · [All projects](#project-collection) · [In development](#projects-in-development)
+[About me](#professional-summary) · [Workflow focus](#business-analysis--workflow-focus) · [Featured projects](#featured-work) · [All projects](#project-collection) · [AI applications](#ai-solutions--automation-portfolio)
 
 ---
 
@@ -29,7 +29,7 @@ My professional practice centres on:
 - **Automation:** identify repeatable steps and define the rules, controls, and human review a solution needs.
 - **Stakeholder communication:** explain decisions, findings, and tradeoffs in language people can act on.
 
-The projects below combine a working independent AI application with academic technical foundations. Each project identifies its implemented scope and evidence. Each project identifies its own implemented scope and evidence.
+The projects below combine independent AI application prototypes with academic technical foundations. Each project identifies its implemented scope and evidence.
 
 ## What I bring
 
@@ -46,25 +46,27 @@ My broader professional toolkit includes Python, SQL, Excel, Power BI, Tableau, 
 
 ## AI solutions & automation portfolio
 
-### StyleARA AI — Working prototype
+### StyleARA AI — Local prototype
 
-**Status: Functional local prototype · Independent AI application**
+**Status: Implemented local prototype · Independent AI application · Private source**
 
-An AI-powered styling assistant that generates structured outfit recommendations based on occasion, personal style, budget, and outfit preference. Users can request separate model and flat-lay images on demand to manage API usage.
+An AI styling assistant with occasion, style, budget, and outfit preferences; structured outfit recommendations; budget filtering; and on-demand model or flat-lay image generation through server-side API routes.
 
-**Focus:** AI product development · Business requirements · API integration · Cost-aware design · User testing
+**Focus:** AI product development · Business requirements · API integration · Cost-aware design
 
-[Explore StyleARA AI →](https://github.com/Ridwat/styleara-ai)
+Source is currently private. Live API behaviour and deployment were not verified in this review; estimated prices are not retailer listings.
 
-### RequestFlow AI
+### RequestFlow AI — Prototype under validation
 
-**Status: In development · Independent workflow automation project**
+**Status: Local prototype · Reviewer workflow requires correction · Private source**
 
-An AI-enabled request-intake and workflow assistant being designed around business rules, routing, prioritization, and human approval.
+A Streamlit application with OpenAI-assisted request classification, rule-based fallback, SQLite request tracking, and SMTP notification code. The source includes a reviewer dashboard and history records.
 
-**Focus:** Requirements · Workflow design · Transparency · Accountability
+**Current validation gap:** reviewer-save logic is unreachable in the inspected code, and the empty dashboard can reference an undefined variable. End-to-end review and status-update behaviour must be corrected and tested before a validated-demo claim.
 
-This project will join the completed showcase when its implementation, demo, and validation are available.
+**Focus:** Requirements · Workflow automation · API integration · Human oversight · Auditability
+
+Source is currently private; a public demo or case study is not yet available.
 
 ### Clinical EMR workflow automation — Planned
 
@@ -189,7 +191,7 @@ These repositories preserve the learning journey. Their documentation identifies
 
 ## How to read this portfolio
 
-This portfolio includes a working independent AI application, academic projects, and learning prototypes. Results identified as “saved” or “recorded” were checked against existing notebook outputs; they were not independently rerun during the portfolio documentation review. A configured CI workflow is not proof of a passing run, and deployment exercises are not presented as live services.
+This portfolio includes independent AI application prototypes, academic projects, and learning prototypes. Results identified as “saved” or “recorded” were checked against existing notebook outputs; they were not independently rerun during the portfolio documentation review. A configured CI workflow is not proof of a passing run, and deployment exercises are not presented as live services.
 
 Each project explains its question, method or available materials, evidence, limitations, and next improvements. Business relevance describes transferable skills rather than claiming commercial impact.
 
