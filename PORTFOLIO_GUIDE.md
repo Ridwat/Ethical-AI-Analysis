@@ -13,7 +13,9 @@ Keep the featured collection selective. Replace weaker entries as stronger indep
 
 ## Recommended profile setup
 
-The main overview is ready in [PORTFOLIO.md](PORTFOLIO.md). A GitHub profile README requires a public repository named exactly **Ridwat**, containing **README.md**. Copy the ready-to-use [PROFILE_README.md](PROFILE_README.md) into that repository as `README.md`. Its supporting links already use full URLs and work from the profile repository. When updating the overview, keep `PORTFOLIO.md` and `PROFILE_README.md` aligned.
+The live profile is [Ridwat/README.md](https://github.com/Ridwat/Ridwat/blob/main/README.md). Keep its backup [PROFILE_README.md](PROFILE_README.md) synchronized when editing the profile. The detailed project catalogue remains [PORTFOLIO.md](PORTFOLIO.md).
+
+RequestFlow AI and StyleARA AI currently have private source. Describe their scope publicly without presenting private repository links as visitor-accessible demos. Update their status only when supported by implementation and validation evidence.
 
 Recommended six pins:
 - Ethical-AI-Analysis
