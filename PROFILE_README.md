@@ -1,197 +1,48 @@
 # Adetola Odulaja
 
-### Business Analyst | Workflow Analysis & Automation
+### AI Solutions & Business Transformation Professional
+**Business Analysis · AI Applications · Workflow Automation · Data Analytics · Responsible AI**
 
-**Simplification · Automation · Data Integrity**  
-Ottawa, Canada
+CBAP-certified Business Analyst and Salesforce Certified Business Analyst and Agentforce Specialist based in Ottawa, Canada. I work at the intersection of business processes, data, and technology: translating ambiguous needs into requirements, defining business rules, improving workflows, and evaluating opportunities for responsible automation.
 
----
+My focus is **turning business problems into practical, testable technology solutions**—with clear human oversight, data integrity, and measurable outcomes.
 
-## Professional summary
+## Featured AI solutions
 
-I am a CBAP-certified Business Analyst and Salesforce Certified Business Analyst working at the intersection of business processes, data, and technology. In Sales Effectiveness Operations and Business Analysis, I translate stakeholder needs into requirements, define business rules, analyze workflows, and validate reporting and CRM data. My focus is simplification, automation, and data integrity: reducing manual effort, clarifying how work moves through systems, and making information reliable enough to guide decisions.
+| Project | Status | What it demonstrates |
+| --- | --- | --- |
+| **StyleARA AI — Personal Styling Assistant** | **Local prototype · Private source** | Next.js, TypeScript, OpenAI API, outfit recommendations, budget filtering, and on-demand image generation |
+| **RequestFlow AI — Request Management** | **Prototype under validation · Private source** | Streamlit, AI-assisted routing, SQLite tracking, and SMTP notification code; reviewer-save flow needs correction |
+| **Clinical EMR Workflow Automation** | **Planned** | Healthcare workflow analysis, synthetic-data prototypes, privacy, audit trails, and clinician review |
+| **Job Application Workflow Automation** | **Planned** | Job matching, application tracking, follow-up workflows, and user-controlled actions |
 
-My Data Analytics & Artificial Intelligence diploma from Willis College, Ottawa, strengthens this practice with hands-on academic work in Python, data preparation, machine learning, model evaluation, and responsible AI. I combine this technical foundation with operational analysis and stakeholder collaboration to connect a business problem to a practical, testable solution.
+*Private source repositories cannot be opened by public visitors. Prototype descriptions reflect inspected code; live integrations were not tested in this review. Planned projects remain concepts.*
 
-**CBAP** · **Salesforce Certified Business Analyst** · **Data Analytics & AI diploma graduate**
+## Selected analytics and AI work
 
-[About me](#professional-summary) · [Workflow focus](#business-analysis--workflow-focus) · [Featured projects](#featured-work) · [All projects](#project-collection) · [In development](#projects-in-development)
+- [**Responsible AI: Fairness & Explainability**](https://github.com/Ridwat/Ethical-AI-Analysis) — Model evaluation, group-level metrics, SHAP, LIME, and responsible interpretation.
+- [**Historical Stock Market Data Analysis**](https://github.com/Ridwat/Project-1-Stock-Market-Data-Analysis) — Data cleaning, joins, time-based analysis, and reporting.
+- [**Wine Clustering & Segmentation**](https://github.com/Ridwat/unsupervised-LEARNING-assignment) — Unsupervised learning and visual interpretation.
+- [**Iris Classification API**](https://github.com/Ridwat/mlops-flask-azure-app) — Flask API, model serialization, tests, and CI foundations.
 
----
+Explore the [**full portfolio and project notes**](https://github.com/Ridwat/Ethical-AI-Analysis/blob/main/PORTFOLIO.md), including foundational coursework and documented limitations.
 
-## Business analysis & workflow focus
+## How I approach solutions
 
-My professional practice centres on:
+**Discover the problem → Define requirements and business rules → Design the workflow → Build or prototype → Test and validate → Measure and improve**
 
-- **Workflow analysis:** examine current processes, handoffs, bottlenecks, and opportunities to reduce manual effort.
-- **Requirements and business rules:** turn stakeholder needs into clear system behaviour and acceptance criteria.
-- **Data integrity:** reconcile information, validate KPI logic, and investigate inconsistencies before reporting.
-- **Automation:** identify repeatable steps and define the rules, controls, and human review a solution needs.
-- **Stakeholder communication:** explain decisions, findings, and tradeoffs in language people can act on.
+I bring business analysis, stakeholder communication, KPI and data-quality investigation, and technical experimentation together to design solutions that are useful beyond a demo.
 
-The school projects below demonstrate the technical foundation supporting this work. Each project identifies its own implemented scope and evidence.
+## Skills & tools
 
-## What I bring
+**Business & transformation:** Requirements elicitation, process mapping, acceptance criteria, stakeholder alignment, KPI design, CRM workflows, automation opportunity assessment.
 
-| Capability | How it appears in this portfolio |
-|---|---|
-| Analytical thinking | Clear questions, grouped comparisons, and interpretation of results |
-| Data integrity | Visible preprocessing decisions, schema checks, and limitations |
-| Machine learning | Baselines, feature engineering, model comparisons, and class-level evaluation |
-| Responsible AI | Fairness metrics, explainability, and critical review of headline scores |
-| Technical delivery | APIs, model serialization, containerization, and CI exercises |
-| Business communication | Connecting methods and findings to their practical implications |
+**Technical:** Python, SQL, Excel, Power BI, TypeScript, React, Next.js, APIs, Git/GitHub, machine learning fundamentals, and responsible AI evaluation.
 
-My broader professional toolkit includes Python, SQL, Excel, Power BI, Tableau, and CRM analysis. Individual project pages identify the tools actually used in that work.
-
-## Projects in development
-
-### RequestFlow AI
-
-**Status: In development · Independent workflow automation project**
-
-An AI-enabled request-intake and workflow assistant being designed around business rules, routing, prioritization, and human approval.
-
-**Focus:** Requirements · Workflow design · Transparency · Accountability
-
-This project will join the completed showcase when its implementation, demo, and validation are available.
-
-### AI Stylist
-
-**Status: Planned · Independent AI application**
-
-An AI styling assistant concept for helping users explore outfit ideas and styling recommendations.
-
-**Intended focus:** User needs · Recommendation workflows · Personalization · AI output evaluation
-
-The detailed scope, implementation, and validation will be documented as the project develops.
+**Credentials:** CBAP · Salesforce Certified Business Analyst · Salesforce Agentforce Specialist · Diploma in Data Analytics & Artificial Intelligence.
 
 ---
 
-## Featured work
+📍 Ottawa, Canada · [Explore my repositories](https://github.com/Ridwat?tab=repositories)
 
-### 01 · Responsible AI: Fairness & Explainability
-
-**Question:** Can strong overall model accuracy conceal different outcomes across groups?
-
-Logistic Regression, Fairlearn, SHAP, and LIME are used to examine income classification. The saved run reports 85.37% accuracy alongside differences in group selection and error rates.
-
-**Portfolio value:** Demonstrates performance analysis, explainability, and careful interpretation of AI risks.
-
-[Explore the project →](https://github.com/Ridwat/Ethical-AI-Analysis)
-
-### 02 · Historical Stock Market Analysis
-
-**Question:** How do historical price and volume distributions differ across decades?
-
-An exploratory workflow combines price records with stock metadata and creates time-based summaries and visualizations.
-
-**Portfolio value:** Demonstrates data preparation, joins, analytical reporting, and explicit limitations.
-
-[Explore the project →](https://github.com/Ridwat/Project-1-Stock-Market-Data-Analysis)
-
-### 03 · Wine Clustering & Segmentation
-
-**Question:** Can high-dimensional measurements reveal useful groups without labels?
-
-K-Means and agglomerative clustering are compared on standardized Wine data. The saved run selects three clusters; two PCA components capture 55.4% of variance.
-
-**Portfolio value:** Demonstrates segmentation, model comparison, and visual interpretation.
-
-[Explore the project →](https://github.com/Ridwat/unsupervised-LEARNING-assignment)
-
-### 04 · Fashion-MNIST Neural Network
-
-**Question:** Which clothing categories can a dense neural network distinguish reliably?
-
-A TensorFlow/Keras model achieves 88.91% accuracy in its saved test run, with class-level analysis showing where it struggles.
-
-**Portfolio value:** Demonstrates neural-network training, validation, and error analysis.
-
-[Explore the project →](https://github.com/Ridwat/Neural-Network)
-
-### 05 · Titanic Exploratory Analysis
-
-**Question:** How do survival patterns vary across passenger groups?
-
-Data preparation, family-size features, grouped summaries, and visualizations reveal descriptive differences in the passenger data.
-
-**Portfolio value:** Demonstrates a clear progression from raw data to interpretable findings.
-
-[Explore the project →](https://github.com/Ridwat/Lesson_5_Titanic_EDA)
-
-### 06 · Image Classification Baseline
-
-**Question:** How well can a classical model classify flattened image pixels?
-
-Random Forest tuning and class-level evaluation produce 66.13% test accuracy in the saved run on a small five-class dataset.
-
-**Portfolio value:** Demonstrates baseline construction, hyperparameter tuning, and honest performance assessment.
-
-[Explore the project →](https://github.com/Ridwat/image-classification-random-forest)
-
-## Project collection
-
-### Analytics & machine learning
-
-| Project | Focus | Evidence / scope |
-|---|---|---|
-| [Historical stock analysis](https://github.com/Ridwat/Project-1-Stock-Market-Data-Analysis) | Data preparation and reporting | Executed notebook and submitted PDF |
-| [Titanic EDA](https://github.com/Ridwat/Lesson_5_Titanic_EDA) | Cleaning, features, and group comparisons | Executed notebook and cleaned CSV |
-| [Wine clustering](https://github.com/Ridwat/unsupervised-LEARNING-assignment) | Segmentation and dimensionality reduction | Executed primary notebook |
-| [Image classification](https://github.com/Ridwat/image-classification-random-forest) | Random Forest and tuning | Saved test metrics; dataset ZIP required |
-| [Fashion-MNIST](https://github.com/Ridwat/Neural-Network) | Dense neural network | Saved test metrics |
-| [Trading signal evaluation](https://github.com/Ridwat/Project-3-ML-for-Predicting-Trading-Signal) | Feature engineering and class imbalance | Case study of misleading accuracy |
-
-### AI foundations & responsible AI
-
-| Project | Focus | Evidence / scope |
-|---|---|---|
-| [Fairness and explainability](https://github.com/Ridwat/Ethical-AI-Analysis) | Group metrics, SHAP, and LIME | Executed notebook; no mitigation claim |
-| [LSTM text generation](https://github.com/Ridwat/Generative-AI-Essentials) | Next-word prediction | Executed learning exercise; repetitive output |
-
-### APIs & MLOps practice
-
-| Project | Focus | Current scope |
-|---|---|---|
-| [Fraud detection prototype](https://github.com/Ridwat/credit-card-fraud-mlops) | XGBoost, FastAPI, Docker, and CI | Preprocessing leakage requires correction |
-| [Iris Flask API](https://github.com/Ridwat/mlops-flask-azure-app) | Serialization and inference | No held-out model evaluation |
-| [Continuous-delivery practice](https://github.com/Ridwat/advanced-ml-cd) | API validation, tests, and containers | Keyword sentiment; no working ONNX inference |
-| [Sentiment140 submission](https://github.com/Ridwat/sentiment140-ml-engineering) | Packaged ML engineering coursework | Source ZIP awaits extraction and verification |
-| [MNIST AutoML preparation](https://github.com/Ridwat/ludwig-automl-mnist) | Data and configuration scripts | Training/evaluation placeholders |
-
-<details>
-<summary><strong>Foundational coursework and companion materials</strong></summary>
-
-These repositories preserve the learning journey. Their documentation identifies where the uploaded material is an assignment template, report, or companion version.
-
-- [Git and Colab foundations](https://github.com/Ridwat/colab-git-assignment--AO-)
-- [Python and Pandas materials](https://github.com/Ridwat/lesson-4-assignment)
-- [California Housing workflow materials](https://github.com/Ridwat/lesson-6-ML-basic-assignment)
-- [Housing regression materials](https://github.com/Ridwat/lesson-7-Boston-Housing-Regression-Assignment)
-- [Assignment 8 PDF submission](https://github.com/Ridwat/Assignment-8-ML)
-- [Wine clustering companion notebook](https://github.com/Ridwat/assignment-9-ML)
-- [Amazon review sentiment materials](https://github.com/Ridwat/amazon-review-lesson-10)
-
-</details>
-
-## How to read this portfolio
-
-These are academic projects and learning prototypes. Results identified as “saved” or “recorded” were checked against existing notebook outputs; they were not independently rerun during the portfolio documentation review. A configured CI workflow is not proof of a passing run, and deployment exercises are not presented as live services.
-
-Each project explains its question, method or available materials, evidence, limitations, and next improvements. Business relevance describes transferable skills rather than claiming commercial impact.
-
-
-<details>
-<summary><strong>Portfolio resources</strong></summary>
-
-The maintenance guide explains how to add future projects. The template provides a consistent outline for documenting each case study.
-
-[Project case-study template](https://github.com/Ridwat/Ethical-AI-Analysis/blob/main/PROJECT_TEMPLATE.md) · [Portfolio maintenance guide](https://github.com/Ridwat/Ethical-AI-Analysis/blob/main/PORTFOLIO_GUIDE.md)
-
-</details>
-
----
-
-**Adetola Odulaja** · Ottawa, Canada  
-[GitHub repositories](https://github.com/Ridwat?tab=repositories)
+*This profile includes independent prototypes and academic projects. Implementation status and limitations are documented in the relevant repositories.*
